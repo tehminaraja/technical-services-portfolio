@@ -1,4 +1,4 @@
-import './style.css'
+ import './style.css'
 
 const services = [
   { number: '01', tag: 'Website Development', title: 'Get a website that works for your business.', intro: 'We create modern, mobile-friendly business websites that make services and next steps easy to understand.', items: ['Responsive business websites', 'Restaurant and local-business demos', 'Services and packages pages', 'Deployment and basic content setup'], outcome: 'A polished website that can be adapted to a restaurant, gym, barber, startup, or professional service.' },
